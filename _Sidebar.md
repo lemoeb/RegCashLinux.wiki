@@ -6,3 +6,4 @@
 * Eliminazione Articolo
 * Reportistica
 * Sincronizzazione Shop Online
+* ChangeLog
