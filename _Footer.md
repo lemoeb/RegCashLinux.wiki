@@ -1,0 +1,1 @@
+RegCashLinux - LGPL 3.0
