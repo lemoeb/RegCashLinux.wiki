@@ -1,5 +1,5 @@
 * Introduzione
-* Inserimento Nuovo Articolo
+* [https://github.com/lemoeb/RegCashLinux/wiki#inserimento-nuovo-articolo](Inserimento Nuovo Articolo)
 * Gestione degli Sconti
 * Gestione Pagamento
 * Impostazione articolo Regalo
