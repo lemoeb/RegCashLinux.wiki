@@ -33,6 +33,6 @@ RegCashLinux è un regitratore di Cassa Software, non è comunque un registrator
 * MacOS
 
 ## Ringraziamenti
-Si ringrazia la BitRock per la gentile concessione della licenza OpenSource del loro softaware di installazione CrossPlatform ** [BitRock Install Builder](https://installbuilder.bitrock.com/) **
+Si ringrazia la BitRock per la gentile concessione della licenza OpenSource del loro softaware di installazione CrossPlatform [BitRock Install Builder](https://installbuilder.bitrock.com/)
 
 ![](https://s26.postimg.org/8v5omup2x/bitrock.png)
