@@ -26,3 +26,10 @@ RegCashLinux è un regitratore di Cassa Software, non è comunque un registrator
 
 ## ChangeLog
 -- in stesura --
+
+## Distribuzioni
+* Linux
+* Windows
+* MacOS
+
+![BitRock Installer](https://s26.postimg.org/8v5omup2x/bitrock.png)
