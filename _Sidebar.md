@@ -7,3 +7,5 @@
 * Reportistica
 * Sincronizzazione Shop Online
 * ChangeLog
+* Distribuzioni
+* Ringraziamenti
