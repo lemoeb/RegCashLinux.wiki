@@ -1,3 +1,4 @@
+[Versione Italiana]
 * [Introduzione](https://github.com/lemoeb/RegCashLinux/wiki#introduzione)
 * [Inserimento Nuovo Articolo](https://github.com/lemoeb/RegCashLinux/wiki#inserimento-nuovo-articolo)
 * [Gestione degli Sconti](https://github.com/lemoeb/RegCashLinux/wiki#gestione-degli-sconti)
@@ -9,3 +10,6 @@
 * [ChangeLog](https://github.com/lemoeb/RegCashLinux/wiki#changelog)
 * [Distribuzioni](https://github.com/lemoeb/RegCashLinux/wiki#distribuzioni)
 * [Ringraziamenti](https://github.com/lemoeb/RegCashLinux/wiki#ringraziamenti)
+
+[English Version]
+
